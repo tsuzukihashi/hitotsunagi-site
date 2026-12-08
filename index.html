@@ -37,7 +37,7 @@
 <div class="grid two">
 <div class="card"><h3>0 にしても細い線が残る</h3><p>画素の境目に合わせて描くので、すき間 0 のとき線は出ません。</p></div>
 <div class="card"><h3>トリムした範囲が残る・拡縮がずれる</h3><p>トリムは元に戻せます。大きさをそろえる基準を選べ、比率は保たれます。</p></div>
-<div class="card"><h3>重なった部分を調整できない</h3><p>つなぎ目を原寸〜8倍で見て、ずれを 1 ピクセル単位で動かせます。</p></div>
+<div class="card"><h3>重なった部分を調整できない</h3><p>つなぎ目を原寸〜8倍で見て、ずれを 1 ピクセル単位で動かせます。重なったところは透かして確かめられます。</p></div>
 <div class="card"><h3>結合の途中で落ちる・保存できない</h3><p>小さく区切って描き、大きすぎるときは分割して連番で保存するか、縮めて1枚にするかを選べます。</p></div>
 <div class="card"><h3>広告が出る</h3><p>広告はありません。買い切りです。</p></div>
 <div class="card"><h3>あとで続きを作りたい</h3><p>作りかけのつなぎは保存され、続きから開けます。</p></div>
@@ -47,7 +47,7 @@
 <table>
 <tr><th>並べる</th><td>縦つなぎ・横つなぎ・タイル（列数）・ドラッグで並べかえ</td></tr>
 <tr><th>トリム</th><td>4辺をピクセル単位で・元に戻せる</td></tr>
-<tr><th>つなぎ目</th><td>1〜8倍のルーペ・1px 単位の位置合わせ・重ねる量</td></tr>
+<tr><th>つなぎ目</th><td>1〜8倍のルーペ・1px 単位の位置合わせ・重ねる量・重なりを透かす／ちがいを見る・取り消す／やり直す</td></tr>
 <tr><th>すき間</th><td>0 は本当に 0・色は透明／白／黒／好きな色</td></tr>
 <tr><th>書き出し</th><td>PNG・JPEG・HEIC・PDF・原寸・自動分割・写真／ファイル／共有</td></tr>
 </table>
@@ -80,7 +80,7 @@
 <div class="grid two">
 <div class="card"><h3>A hairline remains even at 0</h3><p>Drawn on pixel boundaries, so no line appears at a 0 gap.</p></div>
 <div class="card"><h3>Trimmed area stays / scaling shifts</h3><p>Trim is reversible. Choose what to match size to; proportions are kept.</p></div>
-<div class="card"><h3>Cannot adjust overlaps</h3><p>View the seam from 1x to 8x and move offsets one pixel at a time.</p></div>
+<div class="card"><h3>Cannot adjust overlaps</h3><p>View the seam from 1x to 8x and move offsets one pixel at a time. See through the overlap to check it.</p></div>
 <div class="card"><h3>Crashes while merging / cannot save</h3><p>Drawn in small pieces; very large results can be split into numbered files or shrunk to one image.</p></div>
 <div class="card"><h3>Ads</h3><p>No ads. One-time purchase.</p></div>
 <div class="card"><h3>Want to continue later</h3><p>Work in progress is saved and can be reopened.</p></div>
@@ -90,7 +90,7 @@
 <table>
 <tr><th>Arrange</th><td>Vertical, horizontal, tiles (columns), drag to reorder</td></tr>
 <tr><th>Trim</th><td>Four edges in pixels, reversible</td></tr>
-<tr><th>Seam</th><td>1x-8x loupe, 1 px alignment, overlap</td></tr>
+<tr><th>Seam</th><td>1x-8x loupe, 1 px alignment, overlap, see-through and difference views, undo and redo</td></tr>
 <tr><th>Gap</th><td>0 is truly 0; transparent, white, black or any color</td></tr>
 <tr><th>Export</th><td>PNG, JPEG, HEIC, PDF; original size; auto split; Photos, Files, share</td></tr>
 </table>
